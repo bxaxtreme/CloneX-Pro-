@@ -1,0 +1,8 @@
+{
+  "framework": "html",
+  "implemented": true,
+  "styling": [
+    "vanilla"
+  ],
+  "note": "Do not expose as selectable until a tested generator exists."
+}

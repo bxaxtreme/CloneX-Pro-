@@ -1,0 +1,1 @@
+import {api} from '../lib/api';export const generateHtml=(project_id:string,design_spec?:object)=>api<{status:string;files:string[]}>('/generation',{method:'POST',body:JSON.stringify({project_id,framework:'html',design_spec})});

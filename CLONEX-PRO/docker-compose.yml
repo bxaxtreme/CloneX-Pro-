@@ -1,0 +1,31 @@
+services:
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      MONGODB_URL: mongodb://mongo:27017
+      REDIS_URL: redis://redis:6379/0
+      STORAGE_DIR: /app/storage
+    ports: ["8000:8000"]
+    volumes: [clonex_storage:/app/storage]
+    depends_on: [mongo, redis]
+    security_opt: ["no-new-privileges:true"]
+  frontend:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports: ["3000:3000"]
+    depends_on: [backend]
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo_data:/data/db]
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server","--appendonly","yes","--maxmemory","128mb","--maxmemory-policy","allkeys-lru"]
+    volumes: [redis_data:/data]
+volumes:
+  mongo_data:
+  redis_data:
+  clonex_storage:

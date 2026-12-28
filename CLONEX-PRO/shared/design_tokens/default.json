@@ -1,0 +1,13 @@
+{
+  "colors": {
+    "background": "#080d18",
+    "foreground": "#f8fafc",
+    "accent": "#5b91ff"
+  },
+  "spacing": {
+    "unit": 4
+  },
+  "radius": {
+    "card": 16
+  }
+}

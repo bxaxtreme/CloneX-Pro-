@@ -1,0 +1,1 @@
+import {api} from '../lib/api';export async function uploadImage(project_id:string,file:File){const f=new FormData();f.set('project_id',project_id);f.set('file',file);return api('/uploads',{method:'POST',body:f})}

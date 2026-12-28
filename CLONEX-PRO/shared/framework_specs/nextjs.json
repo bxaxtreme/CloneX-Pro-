@@ -1,0 +1,6 @@
+{
+  "framework": "nextjs",
+  "implemented": false,
+  "styling": [],
+  "note": "Do not expose as selectable until a tested generator exists."
+}

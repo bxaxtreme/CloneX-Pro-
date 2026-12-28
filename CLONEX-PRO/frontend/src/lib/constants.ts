@@ -1,0 +1,1 @@
+export const FRAMEWORKS=[{id:'html',label:'HTML / CSS / JS',enabled:true},{id:'react',label:'React',enabled:false},{id:'nextjs',label:'Next.js',enabled:false},{id:'vue',label:'Vue',enabled:false}] as const;

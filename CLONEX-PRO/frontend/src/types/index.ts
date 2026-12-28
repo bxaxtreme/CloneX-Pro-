@@ -1,0 +1,1 @@
+export type Project={id:string;name:string;description:string;status:string;created_at:string};export type Inspection={status:string;result:{title:string;url:string;headings:{level:number;text:string}[];sections:{tag:string;text:string}[];images:{src:string;alt:string}[]}};

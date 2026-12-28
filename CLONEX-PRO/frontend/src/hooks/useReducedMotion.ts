@@ -1,0 +1,1 @@
+import {useEffect,useState} from 'react';export function useReducedMotion(){const [value,setValue]=useState(false);useEffect(()=>{const q=window.matchMedia('(prefers-reduced-motion: reduce)');setValue(q.matches);const f=()=>setValue(q.matches);q.addEventListener('change',f);return()=>q.removeEventListener('change',f)},[]);return value}

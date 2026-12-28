@@ -1,0 +1,1 @@
+import {FolderOpen} from 'lucide-react';export default function EmptyState({title,detail}:{title:string;detail:string}){return <div className='rounded-xl border border-dashed border-white/10 px-5 py-12 text-center'><FolderOpen className='mx-auto mb-3 text-slate-600'/><p>{title}</p><p className='mt-2 text-xs text-slate-600'>{detail}</p></div>}

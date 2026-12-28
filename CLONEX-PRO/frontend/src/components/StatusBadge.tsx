@@ -1,0 +1,1 @@
+export default function StatusBadge({status}:{status:string}){return <span className='rounded-full border border-emerald-300/15 bg-emerald-300/[.06] px-2 py-1 text-[9px] uppercase text-emerald-200'>{status}</span>}

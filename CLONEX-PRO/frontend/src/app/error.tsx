@@ -1,0 +1,1 @@
+'use client';export default function ErrorPage({reset}:{error:Error;reset:()=>void}){return <main className='grid min-h-screen place-items-center text-center'><div><h1 className='text-2xl font-semibold'>Workspace interrupted.</h1><button onClick={()=>reset()} className='mt-5 rounded-lg bg-blue-500 px-4 py-2 text-sm'>Try again</button></div></main>}

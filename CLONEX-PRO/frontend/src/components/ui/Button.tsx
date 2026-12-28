@@ -1,0 +1,1 @@
+import type {ButtonHTMLAttributes} from 'react';export default function Button(p:ButtonHTMLAttributes<HTMLButtonElement>){return <button {...p} className={`rounded-xl bg-blue-500 px-4 py-3 text-xs font-semibold text-white hover:bg-blue-400 disabled:opacity-50 ${p.className||''}`}>{p.children}</button>}

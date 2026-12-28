@@ -1,0 +1,1 @@
+import {api} from '../lib/api';import type {Inspection} from '../types';export const inspectUrl=(project_id:string,url:string)=>api<Inspection>('/inspection/url',{method:'POST',body:JSON.stringify({project_id,url,viewport:'both'})});

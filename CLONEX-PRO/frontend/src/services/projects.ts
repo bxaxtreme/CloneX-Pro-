@@ -1,0 +1,1 @@
+import {api} from '../lib/api';import type {Project} from '../types';export const projectsApi={list:()=>api<Project[]>('/projects'),create:(name:string,description:string)=>api<Project>('/projects',{method:'POST',body:JSON.stringify({name,description})}),get:(id:string)=>api<Project>(`/projects/${id}`),remove:(id:string)=>api(`/projects/${id}`,{method:'DELETE'})};
